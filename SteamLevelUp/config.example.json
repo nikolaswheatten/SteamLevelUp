@@ -1,0 +1,11 @@
+{
+  "SteamApiKey": "",
+  "SteamId": "",
+  "SteamLoginSecure": "",
+  "Currency": 5,
+  "MaxVerifyRequests": 150,
+  "RequestDelayMs": 3500,
+  "PriceCacheHours": 6,
+  "CacheDir": "cache",
+  "OutputDir": "out"
+}

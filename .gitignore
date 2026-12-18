@@ -1,0 +1,12 @@
+bin/
+obj/
+cache/
+out/
+app/
+dist/
+config.json
+*.user
+*.lnk
+.vs/
+.vscode/
+.idea/
